@@ -2,7 +2,7 @@
 
 🌉 Design Engineer turned AI Product Enthusiast
 
-**AI Product Strategy & Operations** · Enterprise Agentic AI · Ex-McKinsey & BCG
+**AI Product Strategy & GTM** · Enterprise Agentic AI · Ex-McKinsey & BCG
 
 I take enterprise AI agents from first customer conversation to pilot and launch.
 
